@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Passoia: Skincare & Makeup</title>
+    <link
+      rel="shortcut icon"
+      href="imagens/passoia-favicon.ico"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img src="imagens/passoia-logo.png" alt="Logo do site" />
+      </div>
+
+      <nav class="menu">
+        <a href="#">LOOKS</a>
+        <a href="#">LANÇAMENTOS</a>
+        <a href="#">NOVIDADES</a>
+      </nav>
+
+      <div class="menu-mobile-icon">☰</div>
+
+      <div class="menu-mobile">
+        <a href="#">LOOKS</a>
+        <a href="#">LANÇAMENTOS</a>
+        <a href="#">NOVIDADES</a>
+      </div>
+    </header>
+
+    <section class="banner">
+      <img src="imagens/Banner.png" alt="Imagem do produto Revitalift" />
+    </section>
+
+    <section class="titulo-section">
+      <h1>LOOKS E DICAS DE MAQUIAGEM</h1>
+    </section>
+
+    <section class="categorias">
+      <a href="#" class="card">
+        <img src="imagens/card-labio.png" alt="Lábios" />
+      </a>
+
+      <a href="#" class="card">
+        <img src="imagens/card-olhos.png" alt="Olhos" />
+      </a>
+
+      <a href="#" class="card">
+        <img src="imagens/card-rosto.png" alt="Rosto" />
+      </a>
+
+      <a href="#" class="card">
+        <img src="imagens/card-tendencia.png" alt="Tendência" />
+      </a>
+    </section>
+
+    <section class="titulo-section">
+      <h2>APROVEITE OS LANÇAMENTOS</h2>
+    </section>
+
+    <section class="produto-section">
+      <div class="miniaturas">
+        <img src="imagens/miniatura-1.png" alt="" />
+        <img src="imagens/miniatura-2.png" alt="" />
+        <img src="imagens/miniatura-3.png" alt="" />
+      </div>
+
+      <div class="foto-modelo">
+        <img src="imagens/modelo.png" alt="Modelo usando batom" />
+      </div>
+
+      <div class="info-produto">
+        <div class="estrelas">★★★★★</div>
+
+        <h2>Matte Premium</h2>
+
+        <p class="cores-label">Cores disponíveis</p>
+
+        <div class="cores-opcoes">
+          <a href="#" class="cor cor1"></a>
+          <a href="#" class="cor cor2"></a>
+          <a href="#" class="cor cor3"></a>
+          <a href="#" class="cor cor4"></a>
+        </div>
+
+        <h3>Descrição</h3>
+        <p class="descricao">
+          O Batom Matte possui uma fórmula inovadora desenvolvida para entregar
+          o máximo de cor na primeira aplicação com um deslize suave e macio.
+          Tem acabamento matte aveludado e manteiga de manga que ajuda a
+          hidratar e a proteger os lábios contra ressecamento.
+        </p>
+      </div>
+    </section>
+
+    <section class="titulo-section">
+      <h3>NOVIDADES PARA VOCÊ</h3>
+    </section>
+
+    <section class="novidades-banner">
+      <img src="imagens/Banner-2.png" alt="Novidades para você" />
+    </section>
+
+    <footer class="footer">
+      <div class="footer-coluna">
+        <h4>ATENDIMENTO</h4>
+        <ul>
+          <li><a href="#">Fale Conosco</a></li>
+          <li><a href="#">Perguntas Frequentes</a></li>
+          <li><a href="#">Meus Pedidos</a></li>
+          <li><a href="#">Nossas Lojas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-coluna">
+        <h4>FORMAS DE PAGAMENTO</h4>
+        <div class="payment-icons">
+          <img
+            src="imagens/icones-pagamentos/mastercard.png"
+            alt="Mastercard"
+          />
+          <img src="imagens/icones-pagamentos/visa.png" alt="Visa" />
+          <img src="imagens/icones-pagamentos/pix.png" alt="Pix" />
+          <img src="imagens/icones-pagamentos/boleto.png" alt="Boleto" />
+        </div>
+      </div>
+
+      <div class="footer-coluna">
+        <h4>SIGA-NOS NAS REDES SOCIAIS</h4>
+        <div class="social-icons">
+          <a href="#"
+            ><img
+              src="imagens/icones-social/instagram-icon.png"
+              alt="Instagram"
+          /></a>
+          <a href="#"
+            ><img src="imagens/icones-social/facebook-icon.png" alt="Facebook"
+          /></a>
+          <a href="#"
+            ><img src="imagens/icones-social/youtube-icon.png" alt="YouTube"
+          /></a>
+          <a href="#"
+            ><img src="imagens/icones-social/twitter-icon.png" alt="Twitter"
+          /></a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="rodape-bottom">
+      <p>© 2025 Passoia Cosmetics. Todos os direitos reservados.</p>
+    </div>
+
+    <script>
+      const icon = document.querySelector(".menu-mobile-icon");
+      const menu = document.querySelector(".menu-mobile");
+
+      icon.addEventListener("click", () => {
+        menu.style.display = menu.style.display === "flex" ? "none" : "flex";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,480 @@
+/* Reseta margens básicas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    display: flex;               /* Deixa logo e menu lado a lado */
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.logo img {
+    height: 40px;                /* Ajuste simples para o tamanho do logo */
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    gap: 30px;                    /* Espaço entre os links */
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+a:hover {
+    color: rgb(203, 114, 244);
+}
+
+
+/* SEÇÃO DO BANNER */
+.banner img {
+    width: 100%;        /* Faz a imagem ocupar toda a largura da tela */
+    display: block;     /* Remove espaços brancos em volta */
+}
+
+/* SEÇÃO DO TÍTULO */
+.titulo-section {
+    padding-top: 70px;    
+    padding-bottom: 10px;    /* Espaço interno para respirar */
+    text-align: center;        /* Centraliza o h1 */
+}
+
+.titulo-section h1 {
+    font-size: 26px;
+    color: #333;
+    font-weight: bold;
+}
+
+
+.categorias {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.card {
+    width: 300px;
+    text-decoration: none;     /* Remove sublinhado */
+    color: inherit;            /* Mantém a cor do texto */
+    display: block;            /* Faz o link virar um bloco inteiro */
+}
+
+.card img {
+    width: 100%;
+    border-radius: 5px;
+    display: block;
+}
+
+
+.card:hover {
+    opacity: 0.8;
+    transition: 0.2s;
+}
+
+
+
+
+.titulo-section h2 {
+    font-size: 26px;
+    color: #333;
+    font-weight: bold;
+}
+
+
+.titulo-section h3 {
+    font-size: 26px;
+    color: #333;
+    font-weight: bold;
+}
+
+
+
+/* BANNER NOVIDADES */
+.novidades-banner {
+    padding: 30px 20px 100px;
+    text-align: center;
+}
+
+.novidades-banner img {
+    max-width: 1600px;          /* largura máxima */
+    width: 100%;               /* ocupa a largura disponível */
+    display: block;
+    margin: 0 auto;
+}
+
+/* FOOTER */
+.footer {
+    border-top: 1px solid #e5e5e5;
+    padding: 40px 40px 60px;
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    font-size: 14px;
+}
+
+.footer-coluna h4 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer-coluna ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-coluna li {
+    margin-bottom: 6px;
+}
+
+.footer-coluna a {
+    text-decoration: none;
+    color: #555;
+}
+
+
+
+/* ÍCONES DE PAGAMENTO E SOCIAIS */
+.payment-icons img,
+.social-icons img {
+    height: 24px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+
+.footer-coluna a:hover {
+    color:  rgb(203, 114, 244);;
+}
+
+
+.rodape-bottom {
+    text-align: center;        /* centraliza o texto */
+    padding: 20px 0;           /* espaço vertical */
+    background-color: #f5f5f5; /* cor de fundo leve (opcional) */
+    font-size: 14px;
+    color: #666;
+    margin-top: 20px;
+    margin-bottom: 20px;          /* espaço acima (opcional) */
+}
+
+
+
+/* Ícone do menu (hamburguer) */
+.menu-mobile-icon {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    user-select: none;
+}
+
+/* Menu que abre */
+.menu-mobile {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+    padding: 15px;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 999;
+}
+
+.menu-mobile a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #333;
+    padding: 5px 0;
+}
+
+.menu-mobile a:hover {
+    color: rgb(203, 114, 244);
+}
+
+
+/* Em mobile o menu normal some e aparece o hamburguer */
+@media (max-width: 768px) {
+
+    .menu {
+        display: none !important;
+    }
+
+    .menu-mobile-icon {
+        display: block;
+    }
+}
+
+
+
+
+
+/* SECTION DO PRODUTO */
+.produto-section {
+  display: flex;
+  gap: 80px;
+  padding: 40px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* MINIATURAS */
+.miniaturas {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.miniaturas img {
+  width: 90px;
+  border-radius: 4px;
+  display: block;
+}
+
+/* FOTO PRINCIPAL */
+.foto-modelo img {
+  width: 400px;
+  border-radius: 4px;
+  display: block;
+}
+
+/* INFO DO PRODUTO */
+.info-produto {
+  width: 350px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.estrelas {
+  color: #f5c518;
+  font-size: 18px;
+}
+
+.info-produto h2 {
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.cores-label {
+  font-size: 14px;
+  color: #666;
+  margin-top: 10px;
+}
+
+.cores-opcoes {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0 20px 0;
+}
+
+.cor {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+/* Cores das bolinhas */
+.cor1 { background-color: #b19adf; }
+.cor2 { background-color: #d72626; }
+.cor3 { background-color: #5a1414; }
+.cor4 { background-color: #e08a5a; }
+
+.info-produto h3 {
+  margin-bottom: 8px;
+}
+
+.descricao {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.4;
+}
+
+
+
+
+
+@media (max-width: 1024px) {
+    .header {
+        padding: 15px 20px;
+    }
+
+    .produto-section {
+        gap: 40px;
+        padding: 30px 20px;
+    }
+
+    .foto-modelo img {
+        width: 320px;
+    }
+}
+
+/* Ajustes para tablets e celulares (até 768px) */
+@media (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    /* HEADER empilhado e mais compacto */
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 20px;
+        gap: 10px;
+    }
+
+    .logo img {
+        height: 32px;
+    }
+
+    .menu {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    /* TÍTULOS menos altos */
+    .titulo-section {
+        padding-top: 40px;
+        padding-bottom: 10px;
+    }
+
+    .titulo-section h1,
+    .titulo-section h2,
+    .titulo-section h3 {
+        font-size: 20px;
+    }
+
+    /* CATEGORIAS virando grade */
+    .categorias {
+        flex-wrap: wrap;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .card {
+        width: calc(50% - 10px); /* 2 cards por linha */
+    }
+
+    /* PRODUTO ficando em coluna */
+    .produto-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 30px 20px;
+    }
+
+    .miniaturas {
+        flex-direction: row;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .miniaturas img {
+        width: 70px;
+    }
+
+    .foto-modelo img {
+        width: 260px;
+    }
+
+    .info-produto {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    /* BANNER NOVIDADES com menos margem */
+    .novidades-banner {
+        padding: 20px;
+    }
+
+    /* FOOTER empilhado */
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 30px 20px 40px;
+    }
+}
+
+/* Ajustes finos para celulares pequenos (até 480px) */
+@media (max-width: 480px) {
+
+    .header {
+        padding: 10px 16px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .categorias {
+        padding: 20px 10px;
+        gap: 12px;
+    }
+
+    .card {
+        width: 100%; /* 1 card por linha */
+    }
+
+    .produto-section {
+        padding: 20px 10px;
+    }
+
+    .miniaturas img {
+        width: 60px;
+    }
+
+    .foto-modelo img {
+        width: 220px;
+    }
+
+    .footer {
+        padding: 25px 16px 35px;
+        gap: 15px;
+        font-size: 13px;
+    }
+
+    .rodape-bottom {
+        font-size: 12px;
+        padding: 15px 10px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+}
